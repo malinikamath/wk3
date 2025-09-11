@@ -1,0 +1,84 @@
+p {
+    padding-top: 15px;
+}
+
+a {
+    font-size: 16px;
+    color: #b21f50;
+    text-decoration: wavy underline;
+}
+
+*:focus {
+    border: 6px dashed #417243;
+    outline: none;
+}
+
+h1 {
+    text-align: center;
+    line-height: 2;
+    font-family: "Syncopate", sans-serif;
+}
+
+body {
+    background-image: url("../images/pigeon-background.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: #DDDDDD;
+}
+
+td {
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding: 10px;
+}
+
+thead th {
+    min-width: 125px;
+    padding: 10px;
+    text-transform: uppercase;
+    color: white;
+    background-color: #7e0820;
+    text-align: center;
+}
+
+tbody th {
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+tr:nth-child(even){
+    background-color: #d1d1d1;
+}
+
+tr:nth-child(odd){
+    background-color: transparent;
+}
+
+tr:hover{
+    background-color: rgb(126, 8, 32, 0.25);
+}
+
+table {
+    border-spacing: 0px;
+    border-right: 2px solid black;
+    margin:auto;
+    border-radius: 20px;
+}
+
+thead th:first-child {
+    border-top-left-radius: 20px;
+}
+
+thead th:last-child {
+    border-top-right-radius: 20px;
+}
+
+tbody tr:last-child th:first-child{
+    border-bottom-left-radius: 20px;
+}
+
+tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 20px;
+}
